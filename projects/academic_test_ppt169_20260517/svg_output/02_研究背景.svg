@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Page background -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="bg-decoration">
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="1280" height="4" fill="#2B5B84"/>
+    <!-- Bottom line -->
+    <rect x="80" y="660" width="1120" height="1" fill="#E0E4E8"/>
+  </g>
+
+  <g id="page-header">
+    <!-- Section number -->
+    <text x="80" y="72" font-family="Cambria, SimSun, serif" font-size="14" fill="#3A8FB7">01</text>
+    <!-- Page title -->
+    <text x="80" y="108" font-family="Cambria, SimSun, serif" font-size="28" font-weight="bold" fill="#1A1A1A">研究背景</text>
+    <!-- Title underline -->
+    <rect x="80" y="120" width="80" height="3" fill="#2B5B84"/>
+  </g>
+
+  <g id="card-definition">
+    <!-- Card 1: Definition -->
+    <rect x="80" y="160" width="540" height="120" rx="8" fill="#F5F7FA"/>
+    <rect x="80" y="160" width="4" height="120" fill="#3A8FB7"/>
+    <use data-icon="tabler-outline/search" x="104" y="186" width="28" height="28" fill="#3A8FB7" stroke-width="2"/>
+    <text x="148" y="200" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A">微塑料定义</text>
+    <text x="148" y="232" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">粒径 &lt; 5mm 的塑料碎片，包括纤维、碎片、薄膜等形态</text>
+    <text x="148" y="258" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">已成为全球性新型环境污染物</text>
+  </g>
+
+  <g id="card-pollution">
+    <!-- Card 2: Freshwater pollution status -->
+    <rect x="660" y="160" width="540" height="120" rx="8" fill="#F5F7FA"/>
+    <rect x="660" y="160" width="4" height="120" fill="#2B5B84"/>
+    <use data-icon="tabler-outline/droplet" x="684" y="186" width="28" height="28" fill="#2B5B84" stroke-width="2"/>
+    <text x="728" y="200" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A">淡水环境污染现状</text>
+    <text x="728" y="232" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">国内外水库、湖泊、河流中均已检出微塑料</text>
+    <text x="728" y="258" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">饮用水水源地污染尤为值得关注</text>
+  </g>
+
+  <g id="card-importance">
+    <!-- Card 3: Tangpu Reservoir importance -->
+    <rect x="80" y="310" width="540" height="120" rx="8" fill="#F5F7FA"/>
+    <rect x="80" y="310" width="4" height="120" fill="#6BA368"/>
+    <use data-icon="tabler-outline/map-pin" x="104" y="336" width="28" height="28" fill="#6BA368" stroke-width="2"/>
+    <text x="148" y="350" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A">汤浦水库的重要性</text>
+    <text x="148" y="382" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">绍兴市重要饮用水水源地</text>
+    <text x="148" y="408" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">库容 2.35 亿 m³，服务人口超百万</text>
+  </g>
+
+  <g id="card-significance">
+    <!-- Card 4: Research significance -->
+    <rect x="660" y="310" width="540" height="120" rx="8" fill="#F5F7FA"/>
+    <rect x="660" y="310" width="4" height="120" fill="#2B5B84"/>
+    <use data-icon="tabler-outline/target" x="684" y="336" width="28" height="28" fill="#2B5B84" stroke-width="2"/>
+    <text x="728" y="350" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A">研究意义</text>
+    <text x="728" y="382" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">填补该水源地微塑料研究空白</text>
+    <text x="728" y="408" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">为水源地保护与风险管控提供科学依据</text>
+  </g>
+
+  <g id="key-message">
+    <!-- Bottom key takeaway -->
+    <rect x="80" y="480" width="1120" height="80" rx="8" fill="#FFFFFF"/>
+    <rect x="80" y="480" width="1120" height="80" rx="8" fill="none" stroke="#E0E4E8" stroke-width="1"/>
+    <use data-icon="tabler-outline/alert-triangle" x="120" y="504" width="24" height="24" fill="#3A8FB7" stroke-width="2"/>
+    <text x="160" y="525" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" fill="#1A1A1A">核心问题：水源地微塑料污染 → <tspan fill="#2B5B84" font-weight="bold">公众饮水安全</tspan></text>
+  </g>
+
+  <g id="footer">
+    <text x="1200" y="690" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" fill="#5C5C5C" text-anchor="end">2 / 5</text>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Page background -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="bg-decoration">
+    <rect x="0" y="0" width="1280" height="4" fill="#2B5B84"/>
+    <rect x="80" y="660" width="1120" height="1" fill="#E0E4E8"/>
+  </g>
+
+  <g id="page-header">
+    <text x="80" y="72" font-family="Cambria, SimSun, serif" font-size="14" fill="#3A8FB7">02</text>
+    <text x="80" y="108" font-family="Cambria, SimSun, serif" font-size="28" font-weight="bold" fill="#1A1A1A">研究设计</text>
+    <rect x="80" y="120" width="80" height="3" fill="#2B5B84"/>
+  </g>
+
+  <g id="step-area">
+    <!-- Step 1: Research area -->
+    <rect x="80" y="170" width="260" height="280" rx="8" fill="#F5F7FA"/>
+    <circle cx="210" cy="220" r="28" fill="#2B5B84" fill-opacity="0.1"/>
+    <use data-icon="tabler-outline/map-pin" x="194" y="204" width="32" height="32" fill="#2B5B84" stroke-width="2"/>
+    <text x="210" y="278" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">研究区域</text>
+    <text x="210" y="310" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#5C5C5C" text-anchor="middle">汤浦水库</text>
+    <text x="210" y="336" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#5C5C5C" text-anchor="middle">及主要入库支流</text>
+    <text x="210" y="370" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" fill="#3A8FB7" text-anchor="middle">8 个采样点</text>
+  </g>
+
+  <g id="step-sampling">
+    <!-- Step 2: Sampling plan -->
+    <rect x="370" y="170" width="260" height="280" rx="8" fill="#F5F7FA"/>
+    <circle cx="500" cy="220" r="28" fill="#3A8FB7" fill-opacity="0.1"/>
+    <use data-icon="tabler-outline/flask" x="484" y="204" width="32" height="32" fill="#3A8FB7" stroke-width="2"/>
+    <text x="500" y="278" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">采样方案</text>
+    <text x="500" y="310" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#5C5C5C" text-anchor="middle">表层水 + 沉积物</text>
+    <text x="500" y="336" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#5C5C5C" text-anchor="middle">4 个季节全覆盖</text>
+    <text x="500" y="370" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" fill="#3A8FB7" text-anchor="middle">共 64 份样品</text>
+  </g>
+
+  <g id="step-analysis">
+    <!-- Step 3: Analysis method -->
+    <rect x="660" y="170" width="260" height="280" rx="8" fill="#F5F7FA"/>
+    <circle cx="790" cy="220" r="28" fill="#6BA368" fill-opacity="0.1"/>
+    <use data-icon="tabler-outline/microscope" x="774" y="204" width="32" height="32" fill="#6BA368" stroke-width="2"/>
+    <text x="790" y="278" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">分析方法</text>
+    <text x="790" y="310" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#5C5C5C" text-anchor="middle">体视显微镜鉴定</text>
+    <text x="790" y="336" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#5C5C5C" text-anchor="middle">μ-FTIR 光谱确认</text>
+    <text x="790" y="370" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" fill="#6BA368" text-anchor="middle">定性 + 定量</text>
+  </g>
+
+  <g id="step-assessment">
+    <!-- Step 4: Risk assessment -->
+    <rect x="950" y="170" width="260" height="280" rx="8" fill="#F5F7FA"/>
+    <circle cx="1080" cy="220" r="28" fill="#2B5B84" fill-opacity="0.1"/>
+    <use data-icon="tabler-outline/chart-bar" x="1064" y="204" width="32" height="32" fill="#2B5B84" stroke-width="2"/>
+    <text x="1080" y="278" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">风险评估</text>
+    <text x="1080" y="310" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#5C5C5C" text-anchor="middle">PLI 综合污染指数</text>
+    <text x="1080" y="336" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#5C5C5C" text-anchor="middle">RQ 风险商法</text>
+    <text x="1080" y="370" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" fill="#2B5B84" text-anchor="middle">多指标综合</text>
+  </g>
+
+  <g id="flow-arrows">
+    <!-- Connecting arrows between steps -->
+    <line x1="340" y1="310" x2="370" y2="310" stroke="#E0E4E8" stroke-width="2"/>
+    <polygon points="367,305 377,310 367,315" fill="#E0E4E8"/>
+    <line x1="630" y1="310" x2="660" y2="310" stroke="#E0E4E8" stroke-width="2"/>
+    <polygon points="657,305 667,310 657,315" fill="#E0E4E8"/>
+    <line x1="920" y1="310" x2="950" y2="310" stroke="#E0E4E8" stroke-width="2"/>
+    <polygon points="947,305 957,310 947,315" fill="#E0E4E8"/>
+  </g>
+
+  <g id="tech-note">
+    <!-- Technical note at bottom -->
+    <rect x="80" y="490" width="1120" height="60" rx="6" fill="#F5F7FA"/>
+    <text x="120" y="527" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" fill="#5C5C5C">技术路线：野外采样 → 实验室前处理 → 显微镜分选计数 → μ-FTIR 聚合物鉴定 → 统计分析 → 风险评价</text>
+  </g>
+
+  <g id="footer">
+    <text x="1200" y="690" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" fill="#5C5C5C" text-anchor="end">3 / 5</text>
+  </g>
+</svg>

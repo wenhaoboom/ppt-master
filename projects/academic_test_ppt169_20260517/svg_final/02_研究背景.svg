@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+
+  <g id="bg-decoration">
+    
+    <rect x="0" y="0" width="1280" height="4" fill="#2B5B84" />
+    
+    <rect x="80" y="660" width="1120" height="1" fill="#E0E4E8" />
+  </g>
+
+  <g id="page-header">
+    
+    <text x="80" y="72" font-family="Cambria, SimSun, serif" font-size="14" fill="#3A8FB7">01</text>
+    
+    <text x="80" y="108" font-family="Cambria, SimSun, serif" font-size="28" font-weight="bold" fill="#1A1A1A">研究背景</text>
+    
+    <rect x="80" y="120" width="80" height="3" fill="#2B5B84" />
+  </g>
+
+  <g id="card-definition">
+    
+    <path fill="#F5F7FA" d="M88,160 H612 A8,8 0 0 1 620,168 V272 A8,8 0 0 1 612,280 H88 A8,8 0 0 1 80,272 V168 A8,8 0 0 1 88,160 Z" />
+    <rect x="80" y="160" width="4" height="120" fill="#3A8FB7" />
+    
+  <g transform="translate(104.0, 186.0) scale(1.1666666666666667)" fill="none" stroke="#3A8FB7" stroke-width="2">
+    <path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+    <path d="M21 21l-6 -6" />
+  </g>
+    <text x="148" y="200" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A">微塑料定义</text>
+    <text x="148" y="232" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">粒径 &lt; 5mm 的塑料碎片，包括纤维、碎片、薄膜等形态</text>
+    <text x="148" y="258" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">已成为全球性新型环境污染物</text>
+  </g>
+
+  <g id="card-pollution">
+    
+    <path fill="#F5F7FA" d="M668,160 H1192 A8,8 0 0 1 1200,168 V272 A8,8 0 0 1 1192,280 H668 A8,8 0 0 1 660,272 V168 A8,8 0 0 1 668,160 Z" />
+    <rect x="660" y="160" width="4" height="120" fill="#2B5B84" />
+    
+  <g transform="translate(684.0, 186.0) scale(1.1666666666666667)" fill="none" stroke="#2B5B84" stroke-width="2">
+    <path d="M7.502 19.423c2.602 2.105 6.395 2.105 8.996 0c2.602 -2.105 3.262 -5.708 1.566 -8.546l-4.89 -7.26c-.42 -.625 -1.287 -.803 -1.936 -.397a1.376 1.376 0 0 0 -.41 .397l-4.893 7.26c-1.695 2.838 -1.035 6.441 1.567 8.546" />
+  </g>
+    <text x="728" y="200" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A">淡水环境污染现状</text>
+    <text x="728" y="232" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">国内外水库、湖泊、河流中均已检出微塑料</text>
+    <text x="728" y="258" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">饮用水水源地污染尤为值得关注</text>
+  </g>
+
+  <g id="card-importance">
+    
+    <path fill="#F5F7FA" d="M88,310 H612 A8,8 0 0 1 620,318 V422 A8,8 0 0 1 612,430 H88 A8,8 0 0 1 80,422 V318 A8,8 0 0 1 88,310 Z" />
+    <rect x="80" y="310" width="4" height="120" fill="#6BA368" />
+    
+  <g transform="translate(104.0, 336.0) scale(1.1666666666666667)" fill="none" stroke="#6BA368" stroke-width="2">
+    <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+    <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0" />
+  </g>
+    <text x="148" y="350" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A">汤浦水库的重要性</text>
+    <text x="148" y="382" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">绍兴市重要饮用水水源地</text>
+    <text x="148" y="408" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">库容 2.35 亿 m³，服务人口超百万</text>
+  </g>
+
+  <g id="card-significance">
+    
+    <path fill="#F5F7FA" d="M668,310 H1192 A8,8 0 0 1 1200,318 V422 A8,8 0 0 1 1192,430 H668 A8,8 0 0 1 660,422 V318 A8,8 0 0 1 668,310 Z" />
+    <rect x="660" y="310" width="4" height="120" fill="#2B5B84" />
+    
+  <g transform="translate(684.0, 336.0) scale(1.1666666666666667)" fill="none" stroke="#2B5B84" stroke-width="2">
+    <path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+    <path d="M7 12a5 5 0 1 0 10 0a5 5 0 1 0 -10 0" />
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+  </g>
+    <text x="728" y="350" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A">研究意义</text>
+    <text x="728" y="382" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">填补该水源地微塑料研究空白</text>
+    <text x="728" y="408" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">为水源地保护与风险管控提供科学依据</text>
+  </g>
+
+  <g id="key-message">
+    
+    <path fill="#FFFFFF" d="M88,480 H1192 A8,8 0 0 1 1200,488 V552 A8,8 0 0 1 1192,560 H88 A8,8 0 0 1 80,552 V488 A8,8 0 0 1 88,480 Z" />
+    <path fill="none" stroke="#E0E4E8" stroke-width="1" d="M88,480 H1192 A8,8 0 0 1 1200,488 V552 A8,8 0 0 1 1192,560 H88 A8,8 0 0 1 80,552 V488 A8,8 0 0 1 88,480 Z" />
+    
+  <g transform="translate(120.0, 504.0)" fill="none" stroke="#3A8FB7" stroke-width="2">
+    <path d="M12 9v4" />
+    <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+    <path d="M12 16h.01" />
+  </g>
+    <text x="160" y="525" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" fill="#1A1A1A">核心问题：水源地微塑料污染 → <tspan fill="#2B5B84" font-weight="bold">公众饮水安全</tspan></text>
+  </g>
+
+  <g id="footer">
+    <text x="1200" y="690" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" fill="#5C5C5C" text-anchor="end">2 / 5</text>
+  </g>
+</svg>

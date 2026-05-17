@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Page background -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="bg-decoration">
+    <rect x="0" y="0" width="1280" height="4" fill="#2B5B84"/>
+    <rect x="80" y="660" width="1120" height="1" fill="#E0E4E8"/>
+  </g>
+
+  <g id="page-header">
+    <text x="80" y="72" font-family="Cambria, SimSun, serif" font-size="14" fill="#3A8FB7">03</text>
+    <text x="80" y="108" font-family="Cambria, SimSun, serif" font-size="28" font-weight="bold" fill="#1A1A1A">主要结果</text>
+    <rect x="80" y="120" width="80" height="3" fill="#2B5B84"/>
+  </g>
+
+  <g id="kpi-abundance">
+    <!-- KPI: Abundance range -->
+    <rect x="80" y="160" width="350" height="100" rx="8" fill="#F5F7FA"/>
+    <text x="110" y="200" font-family="Cambria, SimSun, serif" font-size="32" font-weight="bold" fill="#2B5B84">0.5–3.2</text>
+    <text x="302" y="200" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">items/L</text>
+    <text x="110" y="235" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" fill="#5C5C5C">表层水微塑料丰度范围</text>
+  </g>
+
+  <g id="kpi-risk">
+    <!-- KPI: PLI value -->
+    <rect x="460" y="160" width="350" height="100" rx="8" fill="#F5F7FA"/>
+    <text x="490" y="200" font-family="Cambria, SimSun, serif" font-size="32" font-weight="bold" fill="#3A8FB7">PLI = 1.8</text>
+    <text x="490" y="235" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" fill="#5C5C5C">综合污染指数 · 中等风险</text>
+  </g>
+
+  <g id="kpi-dominant">
+    <!-- KPI: Dominant type -->
+    <rect x="840" y="160" width="360" height="100" rx="8" fill="#F5F7FA"/>
+    <text x="870" y="200" font-family="Cambria, SimSun, serif" font-size="22" font-weight="bold" fill="#6BA368">纤维状 &gt; 碎片 &gt; 薄膜</text>
+    <text x="870" y="235" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" fill="#5C5C5C">优势形态类型排序</text>
+  </g>
+
+  <g id="result-composition">
+    <!-- Left panel: Composition -->
+    <rect x="80" y="300" width="540" height="200" rx="8" fill="#FFFFFF"/>
+    <rect x="80" y="300" width="540" height="200" rx="8" fill="none" stroke="#E0E4E8" stroke-width="1"/>
+    <use data-icon="tabler-outline/droplet" x="104" y="320" width="24" height="24" fill="#2B5B84" stroke-width="2"/>
+    <text x="140" y="340" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A">聚合物组成</text>
+    <!-- Bar-like representation -->
+    <rect x="104" y="370" width="340" height="20" rx="4" fill="#2B5B84"/>
+    <text x="454" y="386" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" fill="#5C5C5C">PE 42%</text>
+    <rect x="104" y="400" width="240" height="20" rx="4" fill="#3A8FB7"/>
+    <text x="354" y="416" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" fill="#5C5C5C">PP 28%</text>
+    <rect x="104" y="430" width="160" height="20" rx="4" fill="#6BA368"/>
+    <text x="274" y="446" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" fill="#5C5C5C">PET 18%</text>
+    <rect x="104" y="460" width="80" height="20" rx="4" fill="#E0E4E8"/>
+    <text x="194" y="476" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" fill="#5C5C5C">其他 12%</text>
+  </g>
+
+  <g id="result-spatiotemporal">
+    <!-- Right panel: Spatiotemporal variation -->
+    <rect x="660" y="300" width="540" height="200" rx="8" fill="#FFFFFF"/>
+    <rect x="660" y="300" width="540" height="200" rx="8" fill="none" stroke="#E0E4E8" stroke-width="1"/>
+    <use data-icon="tabler-outline/chart-bar" x="684" y="320" width="24" height="24" fill="#3A8FB7" stroke-width="2"/>
+    <text x="720" y="340" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A">时空分布差异</text>
+    <!-- Temporal -->
+    <text x="700" y="380" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#1A1A1A">时间维度</text>
+    <text x="700" y="408" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#5C5C5C">丰水期（<tspan fill="#2B5B84" font-weight="bold">3.2 items/L</tspan>）&gt; 枯水期（0.5 items/L）</text>
+    <!-- Divider -->
+    <line x1="700" y1="430" x2="1160" y2="430" stroke="#E0E4E8" stroke-width="1"/>
+    <!-- Spatial -->
+    <text x="700" y="458" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#1A1A1A">空间维度</text>
+    <text x="700" y="486" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#5C5C5C">入库口（<tspan fill="#2B5B84" font-weight="bold">高丰度</tspan>）&gt; 库心（低丰度）</text>
+  </g>
+
+  <g id="conclusion-tag">
+    <!-- Bottom conclusion -->
+    <rect x="80" y="540" width="1120" height="56" rx="6" fill="#2B5B84" fill-opacity="0.05"/>
+    <use data-icon="tabler-outline/alert-triangle" x="110" y="554" width="22" height="22" fill="#2B5B84" stroke-width="2"/>
+    <text x="145" y="574" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#1A1A1A">结论：汤浦水库存在<tspan fill="#2B5B84" font-weight="bold">中等水平</tspan>微塑料污染，入库支流输入为主要来源</text>
+  </g>
+
+  <g id="footer">
+    <text x="1200" y="690" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" fill="#5C5C5C" text-anchor="end">4 / 5</text>
+  </g>
+</svg>

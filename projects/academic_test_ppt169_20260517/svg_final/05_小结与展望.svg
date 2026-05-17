@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+
+  <g id="bg-decoration">
+    <rect x="0" y="0" width="1280" height="4" fill="#2B5B84" />
+    <rect x="80" y="660" width="1120" height="1" fill="#E0E4E8" />
+    
+    <path fill="#F5F7FA" d="M712,80 H1208 A12,12 0 0 1 1220,92 V628 A12,12 0 0 1 1208,640 H712 A12,12 0 0 1 700,628 V92 A12,12 0 0 1 712,80 Z" />
+  </g>
+
+  <g id="page-header">
+    <text x="80" y="72" font-family="Cambria, SimSun, serif" font-size="14" fill="#3A8FB7">04</text>
+    <text x="80" y="108" font-family="Cambria, SimSun, serif" font-size="28" font-weight="bold" fill="#1A1A1A">小结与展望</text>
+    <rect x="80" y="120" width="80" height="3" fill="#2B5B84" />
+  </g>
+
+  <g id="conclusion-section">
+    
+    
+  <g transform="translate(80.0, 170.0)" fill="none" stroke="#2B5B84" stroke-width="2">
+    <path d="M3.5 5.5l1.5 1.5l2.5 -2.5" />
+    <path d="M3.5 11.5l1.5 1.5l2.5 -2.5" />
+    <path d="M3.5 17.5l1.5 1.5l2.5 -2.5" />
+    <path d="M11 6l9 0" />
+    <path d="M11 12l9 0" />
+    <path d="M11 18l9 0" />
+  </g>
+    <text x="116" y="190" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#2B5B84">核心结论</text>
+
+    <text x="100" y="240" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" fill="#1A1A1A">汤浦水库存在中等水平微塑料污染</text>
+    <text x="100" y="270" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">PLI = 1.8，需引起管理部门关注</text>
+
+    <line x1="100" y1="298" x2="600" y2="298" stroke="#E0E4E8" stroke-width="1" />
+
+    <text x="100" y="330" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" fill="#1A1A1A">首次系统揭示该水源地微塑料特征</text>
+    <text x="100" y="360" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">填补了区域研究空白</text>
+
+    <line x1="100" y1="388" x2="600" y2="388" stroke="#E0E4E8" stroke-width="1" />
+
+    <text x="100" y="420" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" fill="#1A1A1A">入库支流是微塑料主要输入途径</text>
+    <text x="100" y="450" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">丰水期冲刷效应显著</text>
+  </g>
+
+  <g id="outlook-section">
+    
+    
+  <g transform="translate(740.0, 120.0)" fill="none" stroke="#3A8FB7" stroke-width="2">
+    <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+    <path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6" />
+  </g>
+    <text x="776" y="140" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#3A8FB7">不足与展望</text>
+
+    <text x="760" y="200" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">不足</text>
+    <text x="760" y="232" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="17" fill="#1A1A1A">· 缺少纳米级塑料（&lt; 1μm）分析</text>
+    <text x="760" y="262" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="17" fill="#1A1A1A">· 未涉及微塑料-污染物复合效应</text>
+
+    <line x1="760" y1="295" x2="1160" y2="295" stroke="#E0E4E8" stroke-width="1" />
+
+    <text x="760" y="330" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">展望</text>
+    <text x="760" y="362" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="17" fill="#1A1A1A">· 建立长期监测体系</text>
+    <text x="760" y="392" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="17" fill="#1A1A1A">· 开展微塑料源解析</text>
+    <text x="760" y="422" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="17" fill="#1A1A1A">· 提出针对性管控策略</text>
+  </g>
+
+  <g id="thank-you">
+    
+    <text x="640" y="590" font-family="Cambria, SimSun, serif" font-size="20" fill="#2B5B84" text-anchor="middle">谢谢各位老师，请批评指正</text>
+  </g>
+
+  <g id="footer">
+    <text x="1200" y="690" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" fill="#5C5C5C" text-anchor="end">5 / 5</text>
+  </g>
+</svg>

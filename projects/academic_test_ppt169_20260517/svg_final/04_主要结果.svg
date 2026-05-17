@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+
+  <g id="bg-decoration">
+    <rect x="0" y="0" width="1280" height="4" fill="#2B5B84" />
+    <rect x="80" y="660" width="1120" height="1" fill="#E0E4E8" />
+  </g>
+
+  <g id="page-header">
+    <text x="80" y="72" font-family="Cambria, SimSun, serif" font-size="14" fill="#3A8FB7">03</text>
+    <text x="80" y="108" font-family="Cambria, SimSun, serif" font-size="28" font-weight="bold" fill="#1A1A1A">主要结果</text>
+    <rect x="80" y="120" width="80" height="3" fill="#2B5B84" />
+  </g>
+
+  <g id="kpi-abundance">
+    
+    <path fill="#F5F7FA" d="M88,160 H422 A8,8 0 0 1 430,168 V252 A8,8 0 0 1 422,260 H88 A8,8 0 0 1 80,252 V168 A8,8 0 0 1 88,160 Z" />
+    <text x="110" y="200" font-family="Cambria, SimSun, serif" font-size="32" font-weight="bold" fill="#2B5B84">0.5–3.2</text>
+    <text x="302" y="200" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C">items/L</text>
+    <text x="110" y="235" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" fill="#5C5C5C">表层水微塑料丰度范围</text>
+  </g>
+
+  <g id="kpi-risk">
+    
+    <path fill="#F5F7FA" d="M468,160 H802 A8,8 0 0 1 810,168 V252 A8,8 0 0 1 802,260 H468 A8,8 0 0 1 460,252 V168 A8,8 0 0 1 468,160 Z" />
+    <text x="490" y="200" font-family="Cambria, SimSun, serif" font-size="32" font-weight="bold" fill="#3A8FB7">PLI = 1.8</text>
+    <text x="490" y="235" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" fill="#5C5C5C">综合污染指数 · 中等风险</text>
+  </g>
+
+  <g id="kpi-dominant">
+    
+    <path fill="#F5F7FA" d="M848,160 H1192 A8,8 0 0 1 1200,168 V252 A8,8 0 0 1 1192,260 H848 A8,8 0 0 1 840,252 V168 A8,8 0 0 1 848,160 Z" />
+    <text x="870" y="200" font-family="Cambria, SimSun, serif" font-size="22" font-weight="bold" fill="#6BA368">纤维状 &gt; 碎片 &gt; 薄膜</text>
+    <text x="870" y="235" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" fill="#5C5C5C">优势形态类型排序</text>
+  </g>
+
+  <g id="result-composition">
+    
+    <path fill="#FFFFFF" d="M88,300 H612 A8,8 0 0 1 620,308 V492 A8,8 0 0 1 612,500 H88 A8,8 0 0 1 80,492 V308 A8,8 0 0 1 88,300 Z" />
+    <path fill="none" stroke="#E0E4E8" stroke-width="1" d="M88,300 H612 A8,8 0 0 1 620,308 V492 A8,8 0 0 1 612,500 H88 A8,8 0 0 1 80,492 V308 A8,8 0 0 1 88,300 Z" />
+    
+  <g transform="translate(104.0, 320.0)" fill="none" stroke="#2B5B84" stroke-width="2">
+    <path d="M7.502 19.423c2.602 2.105 6.395 2.105 8.996 0c2.602 -2.105 3.262 -5.708 1.566 -8.546l-4.89 -7.26c-.42 -.625 -1.287 -.803 -1.936 -.397a1.376 1.376 0 0 0 -.41 .397l-4.893 7.26c-1.695 2.838 -1.035 6.441 1.567 8.546" />
+  </g>
+    <text x="140" y="340" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A">聚合物组成</text>
+    
+    <path fill="#2B5B84" d="M108,370 H440 A4,4 0 0 1 444,374 V386 A4,4 0 0 1 440,390 H108 A4,4 0 0 1 104,386 V374 A4,4 0 0 1 108,370 Z" />
+    <text x="454" y="386" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" fill="#5C5C5C">PE 42%</text>
+    <path fill="#3A8FB7" d="M108,400 H340 A4,4 0 0 1 344,404 V416 A4,4 0 0 1 340,420 H108 A4,4 0 0 1 104,416 V404 A4,4 0 0 1 108,400 Z" />
+    <text x="354" y="416" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" fill="#5C5C5C">PP 28%</text>
+    <path fill="#6BA368" d="M108,430 H260 A4,4 0 0 1 264,434 V446 A4,4 0 0 1 260,450 H108 A4,4 0 0 1 104,446 V434 A4,4 0 0 1 108,430 Z" />
+    <text x="274" y="446" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" fill="#5C5C5C">PET 18%</text>
+    <path fill="#E0E4E8" d="M108,460 H180 A4,4 0 0 1 184,464 V476 A4,4 0 0 1 180,480 H108 A4,4 0 0 1 104,476 V464 A4,4 0 0 1 108,460 Z" />
+    <text x="194" y="476" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" fill="#5C5C5C">其他 12%</text>
+  </g>
+
+  <g id="result-spatiotemporal">
+    
+    <path fill="#FFFFFF" d="M668,300 H1192 A8,8 0 0 1 1200,308 V492 A8,8 0 0 1 1192,500 H668 A8,8 0 0 1 660,492 V308 A8,8 0 0 1 668,300 Z" />
+    <path fill="none" stroke="#E0E4E8" stroke-width="1" d="M668,300 H1192 A8,8 0 0 1 1200,308 V492 A8,8 0 0 1 1192,500 H668 A8,8 0 0 1 660,492 V308 A8,8 0 0 1 668,300 Z" />
+    
+  <g transform="translate(684.0, 320.0)" fill="none" stroke="#3A8FB7" stroke-width="2">
+    <path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6" />
+    <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10" />
+    <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14" />
+    <path d="M4 20h14" />
+  </g>
+    <text x="720" y="340" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="bold" fill="#1A1A1A">时空分布差异</text>
+    
+    <text x="700" y="380" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#1A1A1A">时间维度</text>
+    <text x="700" y="408" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#5C5C5C">丰水期（<tspan fill="#2B5B84" font-weight="bold">3.2 items/L</tspan>）&gt; 枯水期（0.5 items/L）</text>
+    
+    <line x1="700" y1="430" x2="1160" y2="430" stroke="#E0E4E8" stroke-width="1" />
+    
+    <text x="700" y="458" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#1A1A1A">空间维度</text>
+    <text x="700" y="486" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#5C5C5C">入库口（<tspan fill="#2B5B84" font-weight="bold">高丰度</tspan>）&gt; 库心（低丰度）</text>
+  </g>
+
+  <g id="conclusion-tag">
+    
+    <path fill="#2B5B84" fill-opacity="0.05" d="M86,540 H1194 A6,6 0 0 1 1200,546 V590 A6,6 0 0 1 1194,596 H86 A6,6 0 0 1 80,590 V546 A6,6 0 0 1 86,540 Z" />
+    
+  <g transform="translate(110.0, 554.0) scale(0.9166666666666666)" fill="none" stroke="#2B5B84" stroke-width="2">
+    <path d="M12 9v4" />
+    <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+    <path d="M12 16h.01" />
+  </g>
+    <text x="145" y="574" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#1A1A1A">结论：汤浦水库存在<tspan fill="#2B5B84" font-weight="bold">中等水平</tspan>微塑料污染，入库支流输入为主要来源</text>
+  </g>
+
+  <g id="footer">
+    <text x="1200" y="690" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" fill="#5C5C5C" text-anchor="end">4 / 5</text>
+  </g>
+</svg>

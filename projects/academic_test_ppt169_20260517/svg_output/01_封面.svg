@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Page background -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="bg-decoration">
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="1280" height="6" fill="#2B5B84"/>
+    <!-- Bottom border line -->
+    <rect x="80" y="650" width="1120" height="1" fill="#E0E4E8"/>
+    <!-- Left decorative vertical line -->
+    <rect x="80" y="80" width="3" height="160" fill="#3A8FB7"/>
+  </g>
+
+  <g id="header-info">
+    <!-- University name -->
+    <text x="640" y="130" font-family="Cambria, SimSun, serif" font-size="16" fill="#5C5C5C" text-anchor="middle">绍兴文理学院 · 环境科学与工程学院</text>
+    <!-- Degree label -->
+    <text x="640" y="165" font-family="Cambria, SimSun, serif" font-size="14" fill="#5C5C5C" text-anchor="middle">本科毕业论文答辩</text>
+  </g>
+
+  <g id="main-title">
+    <!-- Title -->
+    <text x="640" y="320" font-family="Cambria, SimSun, serif" font-size="40" font-weight="bold" fill="#1A1A1A" text-anchor="middle">汤浦水库微塑料污染特征与风险评价</text>
+    <!-- Accent underline -->
+    <rect x="420" y="345" width="440" height="3" fill="#2B5B84"/>
+  </g>
+
+  <g id="subtitle-info">
+    <!-- Subtitle / English -->
+    <text x="640" y="400" font-family="Cambria, SimSun, serif" font-size="16" fill="#5C5C5C" text-anchor="middle">Microplastic Pollution Characteristics and Risk Assessment in Tangpu Reservoir</text>
+  </g>
+
+  <g id="author-info">
+    <!-- Author info block -->
+    <text x="640" y="500" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" fill="#1A1A1A" text-anchor="middle">答辩人：张 明</text>
+    <text x="640" y="540" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#5C5C5C" text-anchor="middle">指导老师：李教授</text>
+    <text x="640" y="580" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" fill="#5C5C5C" text-anchor="middle">2026 年 5 月</text>
+  </g>
+
+  <g id="footer">
+    <text x="1200" y="690" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" fill="#5C5C5C" text-anchor="end">1 / 5</text>
+  </g>
+</svg>
